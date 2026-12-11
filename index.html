@@ -13,7 +13,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-size='26' fill='white'%3EIH%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -50,8 +50,9 @@
     <section class="hero wrap">
       <div class="hero-text">
         <h1>I-Hsuan <span class="nick">(Cynthia)</span> Huang</h1>
-        <p class="lede">I'm an M.S. student in Electrical and Computer Engineering at the University of Michigan, working with Prof. Nima Fazeli and Prof. Xiaonan Huang on visuo-tactile perception for robot manipulation. I build perception systems that help robots see, touch, and act, and I like taking a method from a paper all the way to real hardware.</p>
-        <p class="lede">Before that, I built 3D scene reconstruction pipelines at Philo Homes and machine-vision software for wafer inspection at Gallant Micro. Machining.</p>
+        <p class="lede">I'm an M.S. student in Electrical and Computer Engineering at the University of Michigan, Ann Arbor, where I do research with Prof. Nima Fazeli and Prof. Xiaonan Huang.</p>
+        <p class="lede">My interests are in robot perception and computer vision: visuo-tactile sensing, 3D reconstruction, SLAM, and vision-guided manipulation. I like taking a method from a paper all the way to a working system on real hardware.</p>
+        <p class="lede">Previously, I interned as a computer vision engineer at Philo Homes, building 3D scene reconstruction pipelines, and as a vision software engineer at Gallant Micro. Machining, writing machine-vision software for wafer inspection. As an undergraduate at National Tsing Hua University, I worked on 3D baseball trajectory reconstruction from multi-view video.</p>
         <div class="cta">
           <a class="btn" href="#projects">View my work</a>
           <a class="btn btn-line" href="assets/docs/I-Hsuan_Huang_Resume.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -68,22 +69,35 @@
     </section>
 
     <section class="wrap facts">
-      <div>
-        <h2 class="eyebrow">Interests</h2>
-        <ul class="fact-list">
-          <li>Visuo-tactile perception</li>
-          <li>3D vision &amp; reconstruction</li>
-          <li>SLAM &amp; robot autonomy</li>
-          <li>Vision-guided manipulation</li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="eyebrow">Education</h2>
-        <ul class="fact-list edu">
-          <li><span>M.S. Electrical and Computer Engineering<br><small>University of Michigan, Ann Arbor</small></span><span class="yr">2025–2027 (exp.)</span></li>
-          <li><span>B.S. Power Mechanical Engineering<br><small>National Tsing Hua University, Taiwan</small></span><span class="yr">2021–2025</span></li>
-        </ul>
-      </div>
+      <h2 class="eyebrow">Interests</h2>
+      <ul class="interests">
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 17V7.5a2 2 0 0 1 4 0V15m0-8.5v-1a2 2 0 0 1 4 0V15m0-7a2 2 0 0 1 4 0v7m0-4a2 2 0 0 1 4 0V19a9 9 0 0 1-9 9h-2a9 9 0 0 1-7.2-3.6L5 20.6a2 2 0 0 1 3-2.6l3 2.7"/></svg>
+          <h3>Visuo-tactile perception</h3>
+          <p>Fusing vision and touch to estimate contact geometry and object pose.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 9.5v13L16 29l12-6.5v-13z"/><path d="M4 9.5 16 16l12-6.5M16 16v13"/></svg>
+          <h3>3D vision &amp; reconstruction</h3>
+          <p>Multi-view reconstruction, depth estimation, and point-cloud registration.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V5h22v22z"/><path d="M5 13h8v8M19 5v10h8"/><circle cx="23" cy="22" r="2.2"/><path d="M9 9l4 4 3-1 4 6 3 4" stroke-dasharray="2 2.2"/></svg>
+          <h3>SLAM &amp; robot autonomy</h3>
+          <p>Mapping, localization, and planning for mobile robots.</p>
+        </li>
+        <li>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28h14M8 28v-4h6v4"/><path d="M11 24 14 13l9-5"/><circle cx="14" cy="13" r="1.8"/><path d="M23 8l3 1.5M23 8l1.5-3"/><rect x="23" y="20" width="5" height="5"/></svg>
+          <h3>Vision-guided manipulation</h3>
+          <p>Perception-driven grasping and pick-and-place with robot arms.</p>
+        </li>
+      </ul>
+
+      <h2 class="eyebrow edu-label">Education</h2>
+      <ul class="fact-list edu">
+        <li><span>M.S. Electrical and Computer Engineering<br><small>University of Michigan, Ann Arbor</small></span><span class="yr">2025–2027 (exp.)</span></li>
+        <li><span>B.S. Power Mechanical Engineering<br><small>National Tsing Hua University, Taiwan</small></span><span class="yr">2021–2025</span></li>
+      </ul>
     </section>
 
     <!-- ===== Experience ===== -->
@@ -140,6 +154,7 @@
           <p>A UV-responsive membrane lets one fingertip camera see through the gel when UV is off and record tactile imprints when it is on, so both views share a viewpoint with no extra calibration. I developed VisTacFusion, the model that fuses them to predict contact depth, surface normals, and planar pose, and also runs on either input alone. Using both views cut depth error by 61% and rotation error by 72% compared with touch alone.</p>
           <p class="note">A preliminary version appeared at an IROS 2026 workshop. * Equal contribution.</p>
           <p class="text-links">
+            <a href="assets/docs/GelSlim5.pdf" target="_blank" rel="noopener">PDF →</a>
             <a href="https://gelslim5.github.io/geslim5_website/" target="_blank" rel="noopener">Project page →</a>
             <a href="https://github.com/cynthiahuang1004/VisTacFusion" target="_blank" rel="noopener">Code →</a>
             <a href="assets/img/vistacfusion-arch.jpg" target="_blank" rel="noopener">Architecture →</a>
@@ -162,10 +177,19 @@
         <h3>Undergraduate Research Assistant, National Tsing Hua University</h3>
         <p>Sep 2023 – Dec 2024 · Advised by Prof. Min-Chun Hu</p>
       </div>
-      <article class="paper paper-solo">
+      <article class="paper paper-top">
+        <div class="paper-media photo"><img src="assets/img/baseball-unity.jpg" alt="Unity visualization of reconstructed baseball trajectories leaving home plate, colored by batted-ball type." loading="lazy"></div>
         <div class="paper-text">
-          <h3>3D Baseball Trajectory Reconstruction and Prediction</h3>
-          <p>A pipeline that finds the ball with YOLOv8, triangulates it across cameras, and predicts where it will land, processing a 6-second clip in 9.47 s. Frame differencing and OpenPose improved detection by 25% mAP, curve fitting and FFT denoising fill in missed frames, and a small MLP predicts the landing point.</p>
+          <p class="eyebrow">Undergraduate research project · Team of four</p>
+          <h3>3D Baseball Trajectory Reconstruction and Prediction from Multi-View Video</h3>
+          <p>Systems like MLB's Statcast track every pitch and batted ball, but they cost far more than most teams can spend. We built a low-cost alternative that reconstructs a ball's 3D flight from ordinary cameras, predicts where it will land, and visualizes the result for coaching.</p>
+          <ul class="bullets">
+            <li><b>Detection.</b> Trained YOLOv8 on hand-labeled bullpen and 8-camera game footage. Frame differencing removes false ball detections, and OpenPose wrist keypoints correct the bat's orientation, improving detection by 25% mAP.</li>
+            <li><b>Robust tracking.</b> Compared curve fitting, Kalman filtering, cubic interpolation, and FFT denoising for recovering missed frames; polynomial fitting with FFT denoising gave the smoothest, most accurate tracks.</li>
+            <li><b>3D reconstruction.</b> Synchronized the cameras and triangulated the ball from calibrated projection matrices, processing a 6-second clip in 9.47 s.</li>
+            <li><b>Landing-point prediction.</b> Trained an MLP on launch speed, launch and spray angles, pitch type, and strike-zone location. Over 60 input sets and 40 architectures showed spray angle matters most; a 512-256-512 network worked best.</li>
+            <li><b>Visualization.</b> Built a regulation-size field in Unity that draws each trajectory by batted-ball type, with launch-angle and spray charts and a strike-zone view.</li>
+          </ul>
         </div>
       </article>
     </section>
@@ -261,7 +285,7 @@
 
       <h3 class="sub-title">More projects</h3>
       <ul class="more">
-        <li><span class="more-name">PARCEL: robot memory for objects shuffled out of sight</span><span class="more-meta">3D Robot Perception · Fall 2026</span><span class="more-desc">A belief that tracks arrangement parity, matching the exact oracle with four cups and finding hidden objects in fewer lifts than learned memories.</span></li>
+        <li><span class="more-name">PARCEL: robot memory for objects shuffled out of sight</span><span class="more-meta">3D Robot Perception · Fall 2026</span><span class="more-desc">A belief that tracks arrangement parity, matching the exact oracle with four cups and finding hidden objects in fewer lifts than learned memories. <a href="https://github.com/kevinyjn1/Memory-As-Samples" target="_blank" rel="noopener">Code →</a></span></li>
         <li><span class="more-name">Road condition classification</span><span class="more-meta">ML &amp; Applications · Spring 2025</span><span class="more-desc">Compared six CNNs for cracks, potholes, and open manholes; EfficientNetB7 reached 97.36% accuracy. <a href="https://github.com/cynthiahuang1004/ML_Road_Condition_Classification" target="_blank" rel="noopener">Code →</a></span></li>
         <li><span class="more-name">Loudspeaker compensation filter</span><span class="more-meta">Digital Signal Processing · Fall 2024</span><span class="more-desc">An FIR filter, designed with STFT analysis and Hamming windowing, that flattens a loudspeaker's response. <a href="https://github.com/cynthiahuang1004/DSP_Loudspeaker_Compensation_Filter_Design" target="_blank" rel="noopener">Code →</a></span></li>
         <li><span class="more-name">Analog motor speed controller</span><span class="more-meta">Control Systems II · Spring 2024</span><span class="more-desc">A PI controller with zero steady-state error built from op-amps, BJTs, and a frequency-to-voltage converter, tuned in MATLAB.</span></li>
