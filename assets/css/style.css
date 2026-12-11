@@ -277,3 +277,14 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
 .card-more svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
 .card-btn:hover .card-more svg { transform: translateX(3px); }
 .card-btn:hover h3 { text-decoration: none; }
+
+/* round portrait; on phones it sits between the name and the bio */
+.portrait { justify-self: center; width: 100%; max-width: 400px; }
+.portrait img { border-radius: 50%; object-position: 55% 45%; }
+@media (max-width: 760px) {
+  .hero { gap: 0; }
+  .hero-text { display: contents; }
+  .hero h1 { order: 0; margin-bottom: 24px; }
+  .portrait { order: 1; max-width: 220px; justify-self: start; margin-bottom: 28px; }
+  .hero-text > :not(h1) { order: 2; }
+}
