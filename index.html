@@ -10,10 +10,10 @@
   <meta property="og:description" content="Visuo-tactile perception, 3D vision, and robot autonomy. M.S. ECE, University of Michigan.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/img/headshot.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231c3d6e'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-size='26' fill='white'%3EIH%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <script>
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -31,52 +31,58 @@
           <li><a href="#research">Research</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="assets/docs/I-Hsuan_Huang_Resume.pdf" target="_blank" rel="noopener">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
       <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18z" class="half"/><circle cx="12" cy="12" r="9"/></svg>
       </button>
-      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <a class="btn btn-sm" href="assets/docs/I-Hsuan_Huang_Resume.pdf" target="_blank" rel="noopener">CV</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- ===== Intro ===== -->
-    <section class="intro wrap">
-      <div class="intro-text">
+    <!-- ===== Hero ===== -->
+    <section class="hero wrap">
+      <div class="hero-text">
         <h1>I-Hsuan <span class="nick">(Cynthia)</span> Huang</h1>
-        <p>I'm an M.S. student in Electrical and Computer Engineering at the <a href="https://ece.engin.umich.edu/" target="_blank" rel="noopener">University of Michigan</a>, where I work with <a href="https://www.mmintlab.com/" target="_blank" rel="noopener">Prof. Nima Fazeli</a> and Prof. Xiaonan Huang on visuo-tactile perception for robot manipulation. I build perception systems that help robots see, touch, and act, and I like taking a method from a paper all the way to real hardware.</p>
-        <p>Before that, I built 3D scene reconstruction pipelines at Philo Homes, wrote machine-vision software for wafer inspection at Gallant Micro. Machining, and studied Power Mechanical Engineering at National Tsing Hua University in Taiwan.</p>
-        <p class="contact-line">
-          <a href="mailto:ihsuan@umich.edu">Email</a> <span>/</span>
-          <a href="assets/docs/I-Hsuan_Huang_Resume.pdf" target="_blank" rel="noopener">CV</a> <span>/</span>
-          <a href="https://www.linkedin.com/in/i-hsuan-huang/" target="_blank" rel="noopener">LinkedIn</a> <span>/</span>
+        <p class="lede">I'm an M.S. student in Electrical and Computer Engineering at the University of Michigan, working with Prof. Nima Fazeli and Prof. Xiaonan Huang on visuo-tactile perception for robot manipulation. I build perception systems that help robots see, touch, and act, and I like taking a method from a paper all the way to real hardware.</p>
+        <p class="lede">Before that, I built 3D scene reconstruction pipelines at Philo Homes and machine-vision software for wafer inspection at Gallant Micro. Machining.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">View my work</a>
+          <a class="btn btn-line" href="assets/docs/I-Hsuan_Huang_Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <p class="social">
+          <a href="mailto:ihsuan@umich.edu">ihsuan@umich.edu</a>
+          <a href="https://www.linkedin.com/in/i-hsuan-huang/" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://github.com/cynthiahuang1004" target="_blank" rel="noopener">GitHub</a>
         </p>
       </div>
       <figure class="portrait">
         <img src="assets/img/headshot.jpg" alt="I-Hsuan (Cynthia) Huang in front of a bridge over a river" width="800" height="800">
       </figure>
+    </section>
 
-      <div class="intro-cols">
-        <div>
-          <h2 class="label">Interests</h2>
-          <ul class="plain">
-            <li>Visuo-tactile perception</li>
-            <li>3D vision and reconstruction</li>
-            <li>SLAM and robot autonomy</li>
-            <li>Vision-guided manipulation</li>
-          </ul>
-        </div>
-        <div>
-          <h2 class="label">Education</h2>
-          <ul class="plain edu">
-            <li><span class="edu-what">M.S. in Electrical and Computer Engineering</span><span class="edu-where">University of Michigan, Ann Arbor · 2025–2027 (exp.)</span></li>
-            <li><span class="edu-what">B.S. in Power Mechanical Engineering</span><span class="edu-where">National Tsing Hua University, Taiwan · 2021–2025</span></li>
-          </ul>
-        </div>
+    <section class="wrap facts">
+      <div>
+        <h2 class="eyebrow">Interests</h2>
+        <ul class="fact-list">
+          <li>Visuo-tactile perception</li>
+          <li>3D vision &amp; reconstruction</li>
+          <li>SLAM &amp; robot autonomy</li>
+          <li>Vision-guided manipulation</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="eyebrow">Education</h2>
+        <ul class="fact-list edu">
+          <li><span>M.S. Electrical and Computer Engineering<br><small>University of Michigan, Ann Arbor</small></span><span class="yr">2025–2027 (exp.)</span></li>
+          <li><span>B.S. Power Mechanical Engineering<br><small>National Tsing Hua University, Taiwan</small></span><span class="yr">2021–2025</span></li>
+        </ul>
       </div>
     </section>
 
@@ -84,32 +90,34 @@
     <section class="section wrap" id="experience">
       <h2 class="section-title">Experience</h2>
 
-      <article class="job">
-        <header class="job-head">
-          <h3>Computer Vision Engineer Intern, <span>Philo Homes</span></h3>
-          <p class="when">May – Aug 2026 · Remote</p>
-        </header>
-        <p>Built a 3D scene-inpainting pipeline that turns a scan of a furnished room into an aligned, editable mesh of the empty room. A panorama is rendered from the scan, furniture is removed with image editing, and the room is rebuilt with monocular depth and multi-view reconstruction.</p>
-        <ul>
-          <li>Built and stabilized the end-to-end pipeline: panorama rendering, image editing, monocular depth estimation, and COLMAP + OpenMVS reconstruction.</li>
-          <li>Fixed mesh misalignment by combining ICP with gravity alignment and the known orientations of the rendering cameras. Geometry alone cannot tell which way a box-shaped room faces.</li>
-          <li>Wrote a geometry-aware UV retexturing module (plane-based projection, homography, RANSAC) that cut texture-boundary error from 15.9 px to 0.63 px, at 2–3 s per scene.</li>
-        </ul>
-        <p class="stack">Python · Open3D · COLMAP · OpenMVS · ICP · Depth Anything · Docker</p>
+      <article class="tl">
+        <div class="tl-when">May – Aug 2026<br><span>Remote</span></div>
+        <div class="tl-body">
+          <h3>Computer Vision Engineer Intern</h3>
+          <p class="org">Philo Homes</p>
+          <p>Built a 3D scene-inpainting pipeline that turns a scan of a furnished room into an aligned, editable mesh of the empty room. A panorama is rendered from the scan, furniture is removed with image editing, and the room is rebuilt with monocular depth and multi-view reconstruction.</p>
+          <ul>
+            <li>Built and stabilized the end-to-end pipeline: panorama rendering, image editing, monocular depth estimation, and COLMAP + OpenMVS reconstruction.</li>
+            <li>Fixed mesh misalignment by combining ICP with gravity alignment and the known orientations of the rendering cameras.</li>
+            <li>Wrote a geometry-aware UV retexturing module (plane-based projection, homography, RANSAC) that cut texture-boundary error from 15.9 px to 0.63 px, at 2–3 s per scene.</li>
+          </ul>
+          <p class="stack">Python, Open3D, COLMAP, OpenMVS, ICP, Depth Anything, Docker</p>
+        </div>
       </article>
 
-      <article class="job">
-        <header class="job-head">
-          <h3>Vision Software Engineer Intern, <span>Gallant Micro. Machining</span></h3>
-          <p class="when">Sep 2024 – Jun 2025 · Hsinchu, Taiwan</p>
-        </header>
-        <p>Vision software for wafer-defect inspection equipment used in semiconductor manufacturing.</p>
-        <ul>
-          <li>Developed vision algorithms for wafer defect inspection.</li>
-          <li>Built a real-time illumination-control system in Microsoft Visual C++ that ties together optimization code, industrial cameras, lighting controllers, and multi-segment LED hardware.</li>
-          <li>Designed a four-channel LED optimization algorithm that finds suitable lighting settings in under a minute, reaching a grayscale standard deviation of about 2.</li>
-        </ul>
-        <p class="stack">C++ / MSVC · Multithreading · Machine vision · Hardware integration</p>
+      <article class="tl">
+        <div class="tl-when">Sep 2024 – Jun 2025<br><span>Hsinchu, Taiwan</span></div>
+        <div class="tl-body">
+          <h3>Vision Software Engineer Intern</h3>
+          <p class="org">Gallant Micro. Machining</p>
+          <p>Vision software for wafer-defect inspection equipment used in semiconductor manufacturing.</p>
+          <ul>
+            <li>Developed vision algorithms for wafer defect inspection.</li>
+            <li>Built a real-time illumination-control system in Microsoft Visual C++ connecting optimization code, industrial cameras, lighting controllers, and multi-segment LED hardware.</li>
+            <li>Designed a four-channel LED optimization algorithm that finds suitable lighting settings in under a minute, reaching a grayscale standard deviation of about 2.</li>
+          </ul>
+          <p class="stack">C++ / MSVC, multithreading, machine vision, hardware integration</p>
+        </div>
       </article>
     </section>
 
@@ -118,39 +126,46 @@
       <h2 class="section-title">Research</h2>
       <p class="section-lede">A robot needs to know not just what it is holding, but exactly how it is touching it. My research combines vision and touch at the fingertip to estimate contact geometry and object pose.</p>
 
-      <p class="group">Graduate Research Assistant, University of Michigan <span class="when">Jan 2026 – present · advised by Nima Fazeli and Xiaonan Huang</span></p>
+      <div class="role">
+        <h3>Graduate Research Assistant, University of Michigan</h3>
+        <p>Jan 2026 – present · Advised by Prof. Nima Fazeli and Prof. Xiaonan Huang</p>
+      </div>
 
-      <article class="row">
-        <div class="media contain">
-          <img src="assets/img/gelslim-overview.jpg" alt="GelSlim 5.0 switches between a see-through proximity mode with UV off and a tactile mode with UV on; VisTacFusion predicts depth, surface normals, and SE(2) pose." loading="lazy">
-        </div>
-        <div class="row-text">
-          <h3><a href="https://gelslim5.github.io/geslim5_website/" target="_blank" rel="noopener">GelSlim 5.0: Unifying Vision and Touch with a Single Fingertip Camera</a></h3>
+      <article class="paper">
+        <div class="paper-media"><img src="assets/img/gelslim-overview.jpg" alt="GelSlim 5.0 switches between a see-through proximity mode with UV off and a tactile mode with UV on; VisTacFusion predicts depth, surface normals, and SE(2) pose." loading="lazy"></div>
+        <div class="paper-text">
+          <p class="eyebrow">Submitted to ICRA 2027</p>
+          <h3>GelSlim 5.0: Unifying Vision and Touch with a Single Fingertip Camera</h3>
           <p class="authors">Xiangdong Wang*, <b>I-Hsuan Huang*</b>, Xiaohao Xu*, Xili Yi, Nima Fazeli, Xiaonan Huang</p>
-          <p class="venue"><em>Submitted to ICRA 2027.</em> Preliminary version at an IROS 2026 workshop.</p>
-          <p class="links"><a href="https://gelslim5.github.io/geslim5_website/" target="_blank" rel="noopener">project page</a> / <a href="https://github.com/cynthiahuang1004/VisTacFusion" target="_blank" rel="noopener">code</a> / <a href="assets/img/vistacfusion-arch.jpg" target="_blank" rel="noopener">architecture</a></p>
-          <p>A UV-responsive membrane lets one fingertip camera see through the gel when UV is off and record tactile imprints when it is on, so both views share a viewpoint without any extra calibration. I developed VisTacFusion, the model that fuses them to predict contact depth, surface normals, and planar pose. With modality dropout it also runs on either input alone. Using both views cut depth error by 61% and rotation error by 72% compared with touch alone.</p>
+          <p>A UV-responsive membrane lets one fingertip camera see through the gel when UV is off and record tactile imprints when it is on, so both views share a viewpoint with no extra calibration. I developed VisTacFusion, the model that fuses them to predict contact depth, surface normals, and planar pose, and also runs on either input alone. Using both views cut depth error by 61% and rotation error by 72% compared with touch alone.</p>
+          <p class="note">A preliminary version appeared at an IROS 2026 workshop. * Equal contribution.</p>
+          <p class="text-links">
+            <a href="https://gelslim5.github.io/geslim5_website/" target="_blank" rel="noopener">Project page →</a>
+            <a href="https://github.com/cynthiahuang1004/VisTacFusion" target="_blank" rel="noopener">Code →</a>
+            <a href="assets/img/vistacfusion-arch.jpg" target="_blank" rel="noopener">Architecture →</a>
+          </p>
         </div>
       </article>
 
-      <article class="row">
-        <div class="media contain">
-          <img src="assets/img/aligntac-refine.jpg" alt="Grid of tactile images: unlabeled image, teacher depth, mesh at the teacher state, mesh at the aligned state, and ground truth." loading="lazy">
-        </div>
-        <div class="row-text">
+      <article class="paper">
+        <div class="paper-media"><img src="assets/img/aligntac-refine.jpg" alt="Grid of tactile images: unlabeled image, teacher depth, mesh at the teacher state, mesh at the aligned state, and ground truth." loading="lazy"></div>
+        <div class="paper-text">
+          <p class="eyebrow">Under review</p>
           <h3>AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels</h3>
           <p class="authors"><b>I-Hsuan Huang*</b>, Xiaohao Xu*, Xiangdong Wang, Xiaonan Huang, Nima Fazeli</p>
-          <p class="venue"><em>Under review.</em></p>
-          <p>Labeling tactile data usually depends on a chain of calibrated robot kinematics that breaks every time the sensor is remounted. AlignTac instead learns to register a known object mesh directly to a tactile image, so a handful of calibrated touches can label many uncalibrated ones. After a remount, it beats a predictor trained on all the labels while using only 8% of them, and aligning at test time raises pose success to 91.6%.</p>
+          <p>Labeling tactile data usually depends on calibrated robot kinematics that break every time the sensor is remounted. AlignTac learns to register a known object mesh directly to a tactile image, so a handful of calibrated touches can label many uncalibrated ones. After a remount it beats a predictor trained on all the labels while using only 8% of them, and test-time alignment raises pose success to 91.6%.</p>
+          <p class="note">* Equal contribution.</p>
         </div>
       </article>
 
-      <p class="group">Undergraduate Research Assistant, National Tsing Hua University <span class="when">Sep 2023 – Dec 2024 · advised by Min-Chun Hu</span></p>
-
-      <article class="row row-solo">
-        <div class="row-text">
+      <div class="role">
+        <h3>Undergraduate Research Assistant, National Tsing Hua University</h3>
+        <p>Sep 2023 – Dec 2024 · Advised by Prof. Min-Chun Hu</p>
+      </div>
+      <article class="paper paper-solo">
+        <div class="paper-text">
           <h3>3D Baseball Trajectory Reconstruction and Prediction</h3>
-          <p>A pipeline that finds the ball with YOLOv8, triangulates it across cameras, and predicts where it will land. It processes a 6-second clip in 9.47 s. Frame differencing and OpenPose improved detection by 25% mAP, curve fitting and FFT denoising fill in missed frames, and a small MLP predicts the landing point.</p>
+          <p>A pipeline that finds the ball with YOLOv8, triangulates it across cameras, and predicts where it will land, processing a 6-second clip in 9.47 s. Frame differencing and OpenPose improved detection by 25% mAP, curve fitting and FFT denoising fill in missed frames, and a small MLP predicts the landing point.</p>
         </div>
       </article>
     </section>
@@ -158,104 +173,142 @@
     <!-- ===== Projects ===== -->
     <section class="section wrap" id="projects">
       <h2 class="section-title">Projects</h2>
+      <p class="section-lede">Course projects in robotics, 3D vision, and machine learning. Select one for details and the full video.</p>
 
-      <article class="row">
-        <div class="media">
-          <video src="assets/video/armlab-loop.mp4" poster="assets/img/armlab-loop.jpg" muted loop playsinline preload="none" aria-label="RX200 arm picking up blocks, with the camera view on a monitor"></video>
-        </div>
-        <div class="row-text">
-          <h3>Vision-Guided Pick-and-Place with an RX200 Arm</h3>
-          <p class="meta">Robotic Systems Lab (ROB 550), Fall 2025</p>
-          <p class="links"><a href="https://github.com/cynthiahuang1004/ROB550_Armlab" target="_blank" rel="noopener">code</a> / <a href="assets/video/armlab.mp4" target="_blank" rel="noopener">full video</a></p>
-          <p>Calibrated a RealSense camera to a 5-DOF arm, detected blocks with OpenCV, and wrote product-of-exponentials forward kinematics and analytical inverse kinematics from scratch. Typical FK error was under 10 mm, and the arm picked blocks successfully 88% of the time. Users click a block on screen and the arm picks it up; it also ran 10+ cycles of sorting and stacking on its own.</p>
-        </div>
-      </article>
+      <div class="grid">
+        <article class="card">
+          <button type="button" class="card-btn" aria-haspopup="dialog">
+            <div class="card-media"><video src="assets/video/armlab-loop.mp4" poster="assets/img/armlab-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+            <p class="card-meta">Robotic Systems Lab · Fall 2025</p>
+            <h3>Vision-Guided Pick-and-Place with an RX200 Arm</h3>
+            <p class="card-sum">Camera calibration, kinematics from scratch, and click-to-pick autonomy.</p>
+          </button>
+          <div class="detail" hidden>
+            <video src="assets/video/armlab.mp4" poster="assets/img/armlab-loop.jpg" controls muted playsinline preload="none" class="tall"></video>
+            <p>Calibrated a RealSense camera to a 5-DOF arm, detected blocks with OpenCV, and wrote product-of-exponentials forward kinematics and analytical inverse kinematics from scratch. Typical FK error was under 10 mm and the arm picked blocks successfully 88% of the time. Users click a block on screen and the arm picks it up; it also ran 10+ cycles of sorting and stacking on its own.</p>
+            <p class="text-links"><a href="https://github.com/cynthiahuang1004/ROB550_Armlab" target="_blank" rel="noopener">Code →</a></p>
+          </div>
+        </article>
 
-      <article class="row">
-        <div class="media">
-          <video src="assets/video/botlab-loop.mp4" poster="assets/img/botlab-loop.jpg" muted loop playsinline preload="none" aria-label="Small mobile robot driving through a maze of yellow walls"></video>
-        </div>
-        <div class="row-text">
-          <h3>Autonomous Navigation: SLAM, Planning, and Control</h3>
-          <p class="meta">Robotic Systems Lab (ROB 550), Fall 2025</p>
-          <p class="links"><a href="https://github.com/cynthiahuang1004/ROB550_Botlab" target="_blank" rel="noopener">code</a> / <a href="assets/video/botlab.mp4" target="_blank" rel="noopener">full video</a></p>
-          <p>A ROS 2 stack that maps an unknown maze with LiDAR, localizes with a particle filter, plans with A*, and explores frontiers until the map is complete. Motor calibration plus feedforward and PID control kept path following repeatable across four 1 m squares in a row. After tuning, 500 particles at 58 ms per update was enough for 10 Hz localization.</p>
-        </div>
-      </article>
+        <article class="card">
+          <button type="button" class="card-btn" aria-haspopup="dialog">
+            <div class="card-media"><video src="assets/video/botlab-loop.mp4" poster="assets/img/botlab-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+            <p class="card-meta">Robotic Systems Lab · Fall 2025</p>
+            <h3>Autonomous Navigation: SLAM, Planning, and Control</h3>
+            <p class="card-sum">A ROS 2 robot that maps and explores an unknown maze on its own.</p>
+          </button>
+          <div class="detail" hidden>
+            <video src="assets/video/botlab.mp4" poster="assets/img/botlab-loop.jpg" controls muted playsinline preload="none"></video>
+            <p>A ROS 2 stack that maps an unknown maze with LiDAR, localizes with a particle filter, plans with A*, and explores frontiers until the map is complete. Motor calibration plus feedforward and PID control kept path following repeatable across four 1 m squares in a row, and 500 particles at 58 ms per update was enough for 10 Hz localization.</p>
+            <p class="text-links"><a href="https://github.com/cynthiahuang1004/ROB550_Botlab" target="_blank" rel="noopener">Code →</a></p>
+          </div>
+        </article>
 
-      <article class="row">
-        <div class="media contain">
-          <img src="assets/img/vpr-arch.jpg" alt="Multi-branch place-recognition model: DINOv2 or SOLD2, Depth Anything V2, and ResNet50 features combined by MixVPR." loading="lazy">
-        </div>
-        <div class="row-text">
-          <h3>Visual Place Recognition for Loop Closure in DROID-SLAM</h3>
-          <p class="meta">Mobile Robotics (ROB 530), Winter 2026</p>
-          <p class="links"><a href="https://github.com/cynthiahuang1004/ROB530_LiVPR" target="_blank" rel="noopener">code</a></p>
-          <p>DROID-SLAM drifts on long trajectories because it has no global loop closure. We added a place-recognition module that combines DINOv2 or SOLD2 features with Depth Anything V2 and ResNet50, aggregated with MixVPR and trained on GSV-Cities. It reaches 93.6% Recall@1 on Pitts30k and cuts trajectory error on KITTI-07 from 43.9 m to 16.4 m.</p>
-        </div>
-      </article>
+        <article class="card">
+          <button type="button" class="card-btn" aria-haspopup="dialog">
+            <div class="card-media"><video src="assets/video/hanoi-loop.mp4" poster="assets/img/hanoi-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+            <p class="card-meta">Robotics · Spring 2025</p>
+            <h3>Voice-Controlled Robot Arm for Tower of Hanoi</h3>
+            <p class="card-sum">Speech commands, OpenCV perception, and MoveIt planning on a 4-axis arm.</p>
+          </button>
+          <div class="detail" hidden>
+            <video src="assets/video/hanoi.mp4" poster="assets/img/hanoi-loop.jpg" controls playsinline preload="none" class="tall"></video>
+            <p>A 4-axis arm that solves Tower of Hanoi from spoken commands. OpenCV finds the towers by contour, circle, and color detection, and the Google Speech API takes the commands. MoveIt plans collision-free motions, PID motor control runs on an STM32, and trajectories were checked in RViz before running on the real arm.</p>
+            <p class="text-links"><a href="https://github.com/cynthiahuang1004/ROB_4-Axis_Robot_Arm_Trajectory_Planning" target="_blank" rel="noopener">Code →</a></p>
+          </div>
+        </article>
 
-      <article class="row">
-        <div class="media">
-          <video src="assets/video/hanoi-loop.mp4" poster="assets/img/hanoi-loop.jpg" muted loop playsinline preload="none" aria-label="4-axis robot arm moving rings between towers at a robotics competition"></video>
-        </div>
-        <div class="row-text">
-          <h3>Voice-Controlled Robot Arm for Tower of Hanoi</h3>
-          <p class="meta">Robotics, NTHU, Spring 2025</p>
-          <p class="links"><a href="https://github.com/cynthiahuang1004/ROB_4-Axis_Robot_Arm_Trajectory_Planning" target="_blank" rel="noopener">code</a> / <a href="assets/video/hanoi.mp4" target="_blank" rel="noopener">full video (with sound)</a></p>
-          <p>A 4-axis arm that solves Tower of Hanoi from spoken commands. OpenCV finds the towers by contour, circle, and color detection, and the Google Speech API takes the commands. MoveIt plans collision-free motions, and PID motor control runs on an STM32. Trajectories were checked in RViz before running on the real arm.</p>
-        </div>
-      </article>
+        <article class="card">
+          <button type="button" class="card-btn" aria-haspopup="dialog">
+            <div class="card-media figure"><img src="assets/img/vpr-arch.jpg" alt="" loading="lazy"></div>
+            <p class="card-meta">Mobile Robotics · Winter 2026</p>
+            <h3>Visual Place Recognition for DROID-SLAM</h3>
+            <p class="card-sum">Learned loop closure that cut KITTI-07 trajectory error from 43.9 m to 16.4 m.</p>
+          </button>
+          <div class="detail" hidden>
+            <img src="assets/img/vpr-arch.jpg" alt="Multi-branch place-recognition model: DINOv2 or SOLD2, Depth Anything V2, and ResNet50 features combined by MixVPR." class="fig">
+            <p>DROID-SLAM drifts on long trajectories because it has no global loop closure. We added a place-recognition module that combines DINOv2 or SOLD2 features with Depth Anything V2 and ResNet50, aggregated with MixVPR and trained on GSV-Cities. It reaches 93.6% Recall@1 on Pitts30k and cuts trajectory error on KITTI-07 by 62.6%.</p>
+            <p class="text-links"><a href="https://github.com/cynthiahuang1004/ROB530_LiVPR" target="_blank" rel="noopener">Code →</a></p>
+          </div>
+        </article>
 
-      <article class="row">
-        <div class="media contain">
-          <img src="assets/img/cyclegan-results.jpg" alt="CycleGAN results: photographs translated to Chinese landscape painting style and back, and paintings translated to photographs." loading="lazy">
-        </div>
-        <div class="row-text">
-          <h3>CycleGAN for Unpaired Image-to-Image Translation</h3>
-          <p class="meta">Computer Vision (EECS 442), Fall 2025</p>
-          <p>Trained CycleGAN, with ResNet generators and PatchGAN discriminators, to translate between photos and Chinese landscape paintings or Ghibli-style art. Cleaning up the Ghibli training set lowered cycle-reconstruction LPIPS from 0.173 to 0.134. Interpolating the outputs allows blending styles or dialing stylization strength up and down without retraining.</p>
-        </div>
-      </article>
+        <article class="card">
+          <button type="button" class="card-btn" aria-haspopup="dialog">
+            <div class="card-media"><img src="assets/img/cyclegan-results.jpg" alt="" loading="lazy"></div>
+            <p class="card-meta">Computer Vision · Fall 2025</p>
+            <h3>CycleGAN for Unpaired Image Translation</h3>
+            <p class="card-sum">Photos to Chinese landscape painting and Ghibli style, with controllable blending.</p>
+          </button>
+          <div class="detail" hidden>
+            <img src="assets/img/cyclegan-results.jpg" alt="Photographs translated to Chinese landscape painting style and reconstructed back." class="fig narrow">
+            <p>Trained CycleGAN, with ResNet generators and PatchGAN discriminators, to translate between photos and Chinese landscape paintings or Ghibli-style art. Cleaning up the Ghibli training set lowered cycle-reconstruction LPIPS from 0.173 to 0.134, and interpolating the outputs lets you blend styles or dial stylization strength without retraining.</p>
+          </div>
+        </article>
 
-      <article class="row">
-        <div class="media contain">
-          <img src="assets/img/marigold-depth.jpg" alt="Rows of input images, ground-truth depth, reproduced metric depth, and the original paper's depth on seven scenes." loading="lazy">
-        </div>
-        <div class="row-text">
-          <h3>Reproducing Zero-Shot Metric Depth from Defocus Blur</h3>
-          <p class="meta">Machine Learning (EECS 553), Winter 2026</p>
-          <p>Reproduced a method that recovers metric depth from Marigold's relative depth using defocus blur, with no training. On real scenes it beat UniDepthV2, Metric3D, and Depth Pro (RMSE 0.31 vs. 0.69 for the best baseline on one scene). We then swapped in Depth Anything V2 and Lotus, tested on a new dataset, and documented where the claims did not hold.</p>
-        </div>
-      </article>
+        <article class="card">
+          <button type="button" class="card-btn" aria-haspopup="dialog">
+            <div class="card-media figure"><img src="assets/img/marigold-depth.jpg" alt="" loading="lazy"></div>
+            <p class="card-meta">Machine Learning · Winter 2026</p>
+            <h3>Zero-Shot Metric Depth from Defocus Blur</h3>
+            <p class="card-sum">Reproduced a diffusion-based depth method and tested where it holds.</p>
+          </button>
+          <div class="detail" hidden>
+            <img src="assets/img/marigold-depth.jpg" alt="Input images, ground-truth depth, reproduced metric depth, and the original paper's depth on seven scenes." class="fig">
+            <p>Reproduced a method that recovers metric depth from Marigold's relative depth using defocus blur, with no training. On real scenes it beat UniDepthV2, Metric3D, and Depth Pro (RMSE 0.31 vs. 0.69 for the best baseline on one scene). We then swapped in Depth Anything V2 and Lotus, tested on a new dataset, and documented where the claims did not hold.</p>
+          </div>
+        </article>
+      </div>
 
-      <h3 class="more-title">Other projects</h3>
+      <h3 class="sub-title">More projects</h3>
       <ul class="more">
-        <li><b>PARCEL: robot memory for objects shuffled out of sight</b> <span class="meta-inline">3D Robot Perception, Fall 2026.</span> After identical cups are swapped out of view, the parity of the arrangement survives even when per-object beliefs do not. A belief that tracks it matched the exact oracle with four cups and found hidden objects in fewer lifts than learned memories.</li>
-        <li><b>Road condition classification</b> <span class="meta-inline">ML &amp; Applications, Spring 2025.</span> Compared six CNNs for detecting cracks, potholes, and open manholes; EfficientNetB7 reached 97.36% accuracy. <a href="https://github.com/cynthiahuang1004/ML_Road_Condition_Classification" target="_blank" rel="noopener">code</a></li>
-        <li><b>Loudspeaker compensation filter</b> <span class="meta-inline">Digital Signal Processing, Fall 2024.</span> Designed an FIR filter, using STFT analysis and Hamming windowing, that flattens a loudspeaker's frequency response and improves PEAQ. <a href="https://github.com/cynthiahuang1004/DSP_Loudspeaker_Compensation_Filter_Design" target="_blank" rel="noopener">code</a></li>
-        <li><b>Analog motor speed controller</b> <span class="meta-inline">Control Systems II, Spring 2024.</span> A PI controller with zero steady-state error, built from an LM358 op-amp, BJTs, and an LM2907 frequency-to-voltage converter, with component values chosen by simulating it in MATLAB.</li>
+        <li><span class="more-name">PARCEL: robot memory for objects shuffled out of sight</span><span class="more-meta">3D Robot Perception · Fall 2026</span><span class="more-desc">A belief that tracks arrangement parity, matching the exact oracle with four cups and finding hidden objects in fewer lifts than learned memories.</span></li>
+        <li><span class="more-name">Road condition classification</span><span class="more-meta">ML &amp; Applications · Spring 2025</span><span class="more-desc">Compared six CNNs for cracks, potholes, and open manholes; EfficientNetB7 reached 97.36% accuracy. <a href="https://github.com/cynthiahuang1004/ML_Road_Condition_Classification" target="_blank" rel="noopener">Code →</a></span></li>
+        <li><span class="more-name">Loudspeaker compensation filter</span><span class="more-meta">Digital Signal Processing · Fall 2024</span><span class="more-desc">An FIR filter, designed with STFT analysis and Hamming windowing, that flattens a loudspeaker's response. <a href="https://github.com/cynthiahuang1004/DSP_Loudspeaker_Compensation_Filter_Design" target="_blank" rel="noopener">Code →</a></span></li>
+        <li><span class="more-name">Analog motor speed controller</span><span class="more-meta">Control Systems II · Spring 2024</span><span class="more-desc">A PI controller with zero steady-state error built from op-amps, BJTs, and a frequency-to-voltage converter, tuned in MATLAB.</span></li>
       </ul>
     </section>
 
     <!-- ===== Skills ===== -->
     <section class="section wrap" id="skills">
       <h2 class="section-title">Skills</h2>
-      <dl class="skills">
-        <dt>Programming</dt><dd>Python, C/C++, Microsoft Visual C++, MATLAB, Docker, Git</dd>
-        <dt>Vision &amp; learning</dt><dd>PyTorch, TensorFlow, OpenCV, transformers, YOLO, GANs</dd>
-        <dt>3D vision</dt><dd>Open3D, COLMAP, OpenMVS, TSDF fusion, point-cloud registration, ICP, multi-view geometry</dd>
-        <dt>Robotics</dt><dd>ROS / ROS 2, MoveIt, RViz, Gazebo, SLAM, path planning, PID control, Kalman filtering</dd>
-      </dl>
+      <div class="skills">
+        <div><h3 class="eyebrow">Programming</h3><p>Python, C/C++, Microsoft Visual C++, MATLAB, Docker, Git</p></div>
+        <div><h3 class="eyebrow">Vision &amp; Learning</h3><p>PyTorch, TensorFlow, OpenCV, transformers, YOLO, GANs</p></div>
+        <div><h3 class="eyebrow">3D Vision</h3><p>Open3D, COLMAP, OpenMVS, TSDF fusion, point-cloud registration, ICP, multi-view geometry</p></div>
+        <div><h3 class="eyebrow">Robotics</h3><p>ROS / ROS 2, MoveIt, RViz, Gazebo, SLAM, path planning, PID control, Kalman filtering</p></div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let's work together.</h2>
+        <p>I'm looking for full-time roles in robot perception, computer vision, and 3D vision.</p>
+        <div class="cta center">
+          <a class="btn" href="mailto:ihsuan@umich.edu">Email me</a>
+          <a class="btn btn-line" href="https://www.linkedin.com/in/i-hsuan-huang/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer wrap">
-    <div class="footer-inner">
-    <p>The best way to reach me is by email at <a href="mailto:ihsuan@umich.edu">ihsuan@umich.edu</a>. I'm looking for full-time roles in robot perception, computer vision, and 3D vision.</p>
-    <p class="fine">Last updated December 2026.</p>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 I-Hsuan (Cynthia) Huang</p>
+      <p><a href="mailto:ihsuan@umich.edu">ihsuan@umich.edu</a> · <a href="https://github.com/cynthiahuang1004" target="_blank" rel="noopener">GitHub</a></p>
     </div>
   </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" aria-label="Close" data-close>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <p class="card-meta" id="modal-meta"></p>
+      <h3 id="modal-title"></h3>
+      <div id="modal-content"></div>
+    </div>
+  </dialog>
 
   <script src="assets/js/main.js" defer></script>
 </body>
