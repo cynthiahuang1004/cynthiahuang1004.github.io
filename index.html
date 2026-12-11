@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=12">
+  <link rel="stylesheet" href="assets/css/style.css?v=13">
   <script>
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -50,10 +50,10 @@
     <section class="hero wrap">
       <div class="hero-text">
         <h1>I-Hsuan <span class="nick">(Cynthia)</span> Huang</h1>
-        <p class="lede hello">Hi everyone!</p>
-        <p class="lede">I'm an M.S. student in Electrical and Computer Engineering at the University of Michigan, Ann Arbor, specializing in robotics. My interests lie at the intersection of robot perception and computer vision, with a particular focus on visuo-tactile sensing, 3D reconstruction, SLAM, and vision-guided manipulation. I'm passionate about developing perception algorithms and integrating them into robotic systems that operate in the real world.</p>
-        <p class="lede">Currently, I'm a Graduate Research Assistant at Michigan, where I develop multimodal learning models that fuse visual and tactile observations from a single-camera fingertip sensor to estimate contact geometry and object pose. Prior to Michigan, I earned my B.S. in Power Mechanical Engineering from National Tsing Hua University, where I worked on 3D baseball trajectory reconstruction from multi-view video.</p>
-        <p class="lede">My industry experience includes working as a Computer Vision Engineer Intern at Philo Homes, where I developed a 3D scene inpainting pipeline to reconstruct furniture-free indoor environments from room scans, and as a Vision Software Engineer Intern at Gallant Micro. Machining, where I developed machine vision software for semiconductor wafer inspection.</p>
+        <p class="lede hello">Hi, everyone!</p>
+        <p class="lede">I'm an M.S. student in Electrical and Computer Engineering at the University of Michigan, Ann Arbor, specializing in robotics. My interests include robot perception and computer vision, particularly visuo-tactile sensing, 3D reconstruction, SLAM, and vision-guided manipulation.</p>
+        <p class="lede">As a Graduate Research Assistant at Michigan, I develop multimodal learning models for contact geometry and object pose estimation using visuo-tactile sensing. I earned my B.S. in Power Mechanical Engineering from National Tsing Hua University, where I worked on 3D baseball trajectory reconstruction.</p>
+        <p class="lede">Previously, I interned at Philo Homes, developing a 3D scene inpainting pipeline for indoor reconstruction, and at Gallant Micro. Machining, developing machine vision software for semiconductor wafer inspection.</p>
         <div class="cta">
           <a class="btn" href="#projects">View my work</a>
           <a class="btn btn-line" href="assets/docs/I-Hsuan_Huang_Resume.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -207,10 +207,11 @@
       <div class="grid">
         <article class="card">
           <button type="button" class="card-btn" aria-haspopup="dialog">
-            <div class="card-media"><video src="assets/video/armlab-loop.mp4" poster="assets/img/armlab-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+            <div class="card-media"><span class="card-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></span><video src="assets/video/armlab-loop.mp4" poster="assets/img/armlab-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
             <p class="card-meta">Robotic Systems Lab · Fall 2025</p>
             <h3>Vision-Guided Pick-and-Place with an RX200 Arm</h3>
             <p class="card-sum">Camera calibration, kinematics from scratch, and click-to-pick autonomy.</p>
+            <span class="card-more">View details<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
           </button>
           <div class="detail" hidden>
             <video src="assets/video/armlab.mp4" poster="assets/img/armlab-loop.jpg" controls muted playsinline preload="none" class="tall"></video>
@@ -221,10 +222,11 @@
 
         <article class="card">
           <button type="button" class="card-btn" aria-haspopup="dialog">
-            <div class="card-media"><video src="assets/video/botlab-loop.mp4" poster="assets/img/botlab-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+            <div class="card-media"><span class="card-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></span><video src="assets/video/botlab-loop.mp4" poster="assets/img/botlab-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
             <p class="card-meta">Robotic Systems Lab · Fall 2025</p>
             <h3>Autonomous Navigation: SLAM, Planning, and Control</h3>
             <p class="card-sum">A ROS 2 robot that maps and explores an unknown maze on its own.</p>
+            <span class="card-more">View details<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
           </button>
           <div class="detail" hidden>
             <video src="assets/video/botlab.mp4" poster="assets/img/botlab-loop.jpg" controls muted playsinline preload="none"></video>
@@ -235,10 +237,11 @@
 
         <article class="card">
           <button type="button" class="card-btn" aria-haspopup="dialog">
-            <div class="card-media"><video src="assets/video/hanoi-loop.mp4" poster="assets/img/hanoi-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+            <div class="card-media"><span class="card-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></span><video src="assets/video/hanoi-loop.mp4" poster="assets/img/hanoi-loop.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div>
             <p class="card-meta">Robotics · Spring 2025</p>
             <h3>Voice-Controlled Robot Arm for Tower of Hanoi</h3>
             <p class="card-sum">Speech commands, OpenCV perception, and MoveIt planning on a 4-axis arm.</p>
+            <span class="card-more">View details<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
           </button>
           <div class="detail" hidden>
             <video src="assets/video/hanoi.mp4" poster="assets/img/hanoi-loop.jpg" controls playsinline preload="none" class="tall"></video>
@@ -249,10 +252,11 @@
 
         <article class="card">
           <button type="button" class="card-btn" aria-haspopup="dialog">
-            <div class="card-media figure"><img src="assets/img/vpr-arch.jpg" alt="" loading="lazy"></div>
+            <div class="card-media figure"><span class="card-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></span><img src="assets/img/vpr-arch.jpg" alt="" loading="lazy"></div>
             <p class="card-meta">Mobile Robotics · Winter 2026</p>
             <h3>Visual Place Recognition for DROID-SLAM</h3>
             <p class="card-sum">Learned loop closure that cut KITTI-07 trajectory error from 43.9 m to 16.4 m.</p>
+            <span class="card-more">View details<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
           </button>
           <div class="detail" hidden>
             <img src="assets/img/vpr-arch.jpg" alt="Multi-branch place-recognition model: DINOv2 or SOLD2, Depth Anything V2, and ResNet50 features combined by MixVPR." class="fig">
@@ -263,10 +267,11 @@
 
         <article class="card">
           <button type="button" class="card-btn" aria-haspopup="dialog">
-            <div class="card-media"><img src="assets/img/cyclegan-results.jpg" alt="" loading="lazy"></div>
+            <div class="card-media"><span class="card-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></span><img src="assets/img/cyclegan-results.jpg" alt="" loading="lazy"></div>
             <p class="card-meta">Computer Vision · Fall 2025</p>
             <h3>CycleGAN for Unpaired Image Translation</h3>
             <p class="card-sum">Photos to Chinese landscape painting and Ghibli style, with controllable blending.</p>
+            <span class="card-more">View details<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
           </button>
           <div class="detail" hidden>
             <img src="assets/img/cyclegan-results.jpg" alt="Photographs translated to Chinese landscape painting style and reconstructed back." class="fig narrow">
@@ -276,10 +281,11 @@
 
         <article class="card">
           <button type="button" class="card-btn" aria-haspopup="dialog">
-            <div class="card-media figure"><img src="assets/img/marigold-depth.jpg" alt="" loading="lazy"></div>
+            <div class="card-media figure"><span class="card-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg></span><img src="assets/img/marigold-depth.jpg" alt="" loading="lazy"></div>
             <p class="card-meta">Machine Learning · Winter 2026</p>
             <h3>Zero-Shot Metric Depth from Defocus Blur</h3>
             <p class="card-sum">Reproduced a diffusion-based depth method and tested where it holds.</p>
+            <span class="card-more">View details<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span>
           </button>
           <div class="detail" hidden>
             <img src="assets/img/marigold-depth.jpg" alt="Input images, ground-truth depth, reproduced metric depth, and the original paper's depth on seven scenes." class="fig">
