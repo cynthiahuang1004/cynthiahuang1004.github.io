@@ -258,3 +258,5 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
 @media (max-width: 760px) {
   .hero h1 { white-space: normal; font-size: 38px; }
 }
+
+.lede.hello { color: var(--fg); font-weight: 600; font-size: 20px; margin-bottom: 10px; }
