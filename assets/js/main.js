@@ -44,6 +44,16 @@
     lastFocus?.focus?.();
   });
 
+  // Copy email.
+  const copyBtn = $('#copy-email');
+  copyBtn?.addEventListener('click', async () => {
+    const label = $('span', copyBtn);
+    try { await navigator.clipboard.writeText(copyBtn.dataset.email); label.textContent = 'Copied'; }
+    catch { label.textContent = copyBtn.dataset.email; }
+    copyBtn.classList.add('copied');
+    setTimeout(() => { label.textContent = 'Copy email'; copyBtn.classList.remove('copied'); }, 1800);
+  });
+
   // Card videos: play while on screen, pause when scrolled away.
   const videos = $$('.card-media video');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

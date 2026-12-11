@@ -73,8 +73,8 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
 .menu-btn { display: none; }
 
 /* ---------- hero ---------- */
-.hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 72px; align-items: center; padding-top: 96px; padding-bottom: 72px; }
-.hero h1 { font-size: clamp(44px, 6.4vw, 76px); line-height: 1.02; letter-spacing: -0.04em; font-weight: 600; margin-bottom: 30px; }
+.hero { display: grid; grid-template-columns: 1.45fr 1fr; gap: 64px; align-items: center; padding-top: 96px; padding-bottom: 72px; }
+.hero h1 { font-size: clamp(34px, 4.3vw, 54px); line-height: 1.08; letter-spacing: -0.035em; font-weight: 700; white-space: nowrap; margin-bottom: 30px; }
 .nick { color: var(--fg-3); }
 .lede { font-size: 18px; color: var(--fg-2); max-width: 36em; margin-bottom: 14px; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
@@ -105,7 +105,7 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
 
 /* ---------- sections ---------- */
 .section { padding-top: 128px; }
-.section-title { font-size: clamp(36px, 4.6vw, 54px); letter-spacing: -0.035em; font-weight: 600; line-height: 1.05; margin-bottom: 18px; }
+.section-title { font-size: clamp(36px, 4.6vw, 54px); letter-spacing: -0.035em; font-weight: 700; line-height: 1.05; margin-bottom: 18px; }
 .section-lede { font-size: 18px; color: var(--fg-2); max-width: 40em; margin-bottom: 40px; }
 .section-title + .tl { margin-top: 44px; }
 
@@ -173,7 +173,7 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
 
 /* contact */
 .contact { margin-top: 140px; padding: 120px 0; background: var(--bg-2); text-align: center; }
-.contact h2 { font-size: clamp(40px, 6vw, 72px); letter-spacing: -0.04em; font-weight: 600; line-height: 1.05; }
+.contact h2 { font-size: clamp(40px, 6vw, 68px); letter-spacing: -0.04em; font-weight: 700; line-height: 1.05; }
 .contact p { color: var(--fg-2); font-size: 18px; margin-top: 18px; }
 .footer { padding: 28px 0; font-size: 14px; color: var(--fg-3); }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
@@ -229,4 +229,25 @@ a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .card-media img, .card-media video { transition: none; }
+}
+
+/* CV button icon */
+.btn-cv { gap: 7px; }
+.btn-cv svg, .btn-copy svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* company logos */
+.logo { width: 96px; height: 56px; border: 1px solid var(--line); border-radius: 6px; display: grid; place-items: center; margin-bottom: 16px; background: var(--bg); }
+.logo-img { display: block; width: 64px; height: 30px; background: var(--fg);
+  -webkit-mask: url("../img/logos/philo.png") center / contain no-repeat; mask: url("../img/logos/philo.png") center / contain no-repeat; }
+.logo-text { font-weight: 700; font-size: 18px; letter-spacing: .06em; }
+
+/* contact email + copy */
+.email-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 22px; margin-top: 34px; }
+.email-big { font-size: clamp(22px, 2.6vw, 30px); font-weight: 600; letter-spacing: -0.02em; text-decoration: none; border-bottom: 2px solid currentColor; padding-bottom: 2px; }
+.email-big:hover { opacity: .75; }
+.btn-copy { gap: 8px; }
+.btn-copy.copied { background: var(--fg); color: var(--bg); }
+
+@media (max-width: 760px) {
+  .hero h1 { white-space: normal; font-size: 38px; }
 }
