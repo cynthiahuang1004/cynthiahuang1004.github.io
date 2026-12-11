@@ -39,7 +39,9 @@ git push -u origin main
 ## Common edits
 
 - **Update resume:** replace `assets/docs/I-Hsuan_Huang_Resume.pdf` (keep the filename).
-- **Add a project:** copy one `<article class="project">` block in `index.html`. `data-tags` controls the
-  filter (`vision`, `robotics`, `ml`, `control`); the hidden `.project-detail` block is what opens in the popup.
-- **Paper accepted:** change the `badge` text in the Research section and the `pub-venue` line.
-- **Accent color:** `--accent` in `style.css` (both the light and dark blocks).
+- **Add a project:** copy one `<article class="row">` block under Projects in `index.html`.
+  Use `<div class="media">` with a `<video>` (muted loop, plays when on screen) or
+  `<div class="media contain">` with an `<img>` for figures and diagrams.
+- **Paper accepted:** change the `venue` line under Research (e.g. *ICRA 2027*).
+- **Colors / fonts:** tokens at the top of `assets/css/style.css`.
+- **Short looping clips:** ~10 s, no audio, 480–640 px wide, H.264, `-movflags +faststart`.
